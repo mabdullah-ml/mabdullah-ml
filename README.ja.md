@@ -66,6 +66,17 @@ flowchart LR
 | [`ev-battery-eol-cps-mlops`](https://github.com/mabdullah-ml/ev-battery-eol-cps-mlops) | CPSテレメトリ＆EVバッテリー寿命（EOL/RUL）予測ML | PyTorch, MLflow, FastAPI, Docker | ✅ 公開中 |
 | [`enterprise-lakehouse-clv-inventory`](https://github.com/mabdullah-ml/enterprise-lakehouse-clv-inventory) | 製造品質・顧客LTV分析＆在庫自動発注ELTデータ基盤 | Python (Polars), dbt, PostgreSQL, DuckDB | ✅ 公開中 |
 
+### データエンジニアリング・データ分析ポートフォリオ
+
+| リポジトリ | テーマ | 主なスタック | ステータス |
+|---|---|---|---|
+| [`databricks-medallion-streaming-cdc`](https://github.com/mabdullah-ml/databricks-medallion-streaming-cdc) | Databricks CDC・SCD Type 2履歴管理＆スキーマ異常隔離レイクハウス | PySpark, Delta Lake, SCD2, SQL | ✅ 公開中 |
+| [`data-quality-contract-guard`](https://github.com/mabdullah-ml/data-quality-contract-guard) | データコントラクト・スキーマドリフト・Zスコア異常検知CLI | Python CLI, DataOps, CI/CD | ✅ 公開中 |
+| [`aws-serverless-glue-athena-lakehouse`](https://github.com/mabdullah-ml/aws-serverless-glue-athena-lakehouse) | S3 Parquet最適化＆Athena Partition Projection FinOps基盤（Terraform） | AWS S3, Glue, Athena, Terraform | ✅ 公開中 |
+| [`logistics-supplychain-kpi-workbench`](https://github.com/mabdullah-ml/logistics-supplychain-kpi-workbench) | グローバル物流OTIF・キャリアSLA・ボトルネック分析＆Power BI DAX | SQL, Power BI DAX, QuickSight | ✅ 公開中 |
+| [`saas-revenue-cohort-attribution-bi`](https://github.com/mabdullah-ml/saas-revenue-cohort-attribution-bi) | SQL MRRウォーターフォール・NRR/GRR＆SRM検知付きA/B統計検定 | SQL, 統計検定, Python, BI | ✅ 公開中 |
+| [`sql-query-optimizer-bench`](https://github.com/mabdullah-ml/sql-query-optimizer-bench) | SQLアンチパターン診断・複合インデックス提案＆EXPLAINベンチCLI | PostgreSQL, DuckDB, SQLite | ✅ 公開中 |
+
 ---
 
 ## 学位・資格・連絡先
