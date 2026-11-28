@@ -68,6 +68,17 @@ Because client engagements are under NDA, I publish clean, reproducible open-sou
 | [`ev-battery-eol-cps-mlops`](https://github.com/mabdullah-ml/ev-battery-eol-cps-mlops) | CPS IoT Telemetry & EV Battery End-of-Life (RUL) Prediction | PyTorch, MLflow, FastAPI, TimescaleDB, Docker | ✅ Live |
 | [`enterprise-lakehouse-clv-inventory`](https://github.com/mabdullah-ml/enterprise-lakehouse-clv-inventory) | Manufacturing Quality, Customer LTV & Auto-Reorder ELT Stack | Python (Polars), dbt, PostgreSQL, DuckDB, BI | ✅ Live |
 
+### Data Engineering & Data Analytics Portfolio
+
+| Repository | Focus Area | Key Stack | Status |
+|---|---|---|---|
+| [`databricks-medallion-streaming-cdc`](https://github.com/mabdullah-ml/databricks-medallion-streaming-cdc) | Databricks PySpark & Delta Lake Medallion CDC + SCD Type 2 & Quarantine | PySpark, Delta Lake, SCD2, SQL, DAB | ✅ Live |
+| [`data-quality-contract-guard`](https://github.com/mabdullah-ml/data-quality-contract-guard) | Declarative Data Contracts, Schema-Drift & Z-Score Anomaly CLI | Python CLI, DataOps, CI/CD, SQL | ✅ Live |
+| [`aws-serverless-glue-athena-lakehouse`](https://github.com/mabdullah-ml/aws-serverless-glue-athena-lakehouse) | FinOps AWS Lakehouse: Parquet Compaction & Athena Partition Projection | AWS S3, Glue, Athena, Terraform | ✅ Live |
+| [`logistics-supplychain-kpi-workbench`](https://github.com/mabdullah-ml/logistics-supplychain-kpi-workbench) | Global Logistics OTIF %, Carrier SLA Scorecard & Bottleneck BI | SQL, Power BI DAX, QuickSight, Python | ✅ Live |
+| [`saas-revenue-cohort-attribution-bi`](https://github.com/mabdullah-ml/saas-revenue-cohort-attribution-bi) | Window-Function SQL MRR Waterfall, NRR/GRR Cohorts & A/B Z-Test + SRM | SQL, Statistics, Python, BI | ✅ Live |
+| [`sql-query-optimizer-bench`](https://github.com/mabdullah-ml/sql-query-optimizer-bench) | SQL Performance Anti-Pattern Linter, Index Advisor & EXPLAIN Bench CLI | PostgreSQL, DuckDB, SQLite, Python | ✅ Live |
+
 ---
 
 ## Credentials & Contact
